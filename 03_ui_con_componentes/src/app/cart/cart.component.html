@@ -1,0 +1,21 @@
+@if (items().length > 0) {
+  <div class="cart">
+    <h2>Cart ({{ items().length }})</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Quantity</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of items(); track item.product.id) {
+          <tr>
+            <td>{{ item.product.title }}</td>
+            <td class="quantity">{{ item.quantity }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+}

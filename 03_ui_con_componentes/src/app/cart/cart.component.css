@@ -1,0 +1,40 @@
+.cart {
+  margin-top: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: var(--gray-900);
+  font-weight: 500;
+  margin: 0 0 1rem 0;
+  font-family: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 24rem;
+  font-family: var(--inter-font);
+  font-size: 0.875rem;
+}
+
+th {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  color: var(--gray-700);
+  font-weight: 500;
+  border-bottom: 1px solid color-mix(in srgb, var(--gray-900) 15%, transparent);
+}
+
+td {
+  padding: 0.5rem 0.75rem;
+  color: var(--gray-900);
+  border-bottom: 1px solid color-mix(in srgb, var(--gray-900) 8%, transparent);
+}
+
+.quantity {
+  font-weight: 600;
+  color: var(--bright-blue);
+}
